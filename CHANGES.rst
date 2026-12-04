@@ -1,10 +1,17 @@
 Changelog for zest.releaser
 ===========================
 
-9.9.2 (unreleased)
-------------------
+9.10.0 (unreleased)
+-------------------
 
-- Nothing changed yet.
+- Allow choosing the twine repository per package.  Add a
+  ``[zest.releaser.twine_repositories]`` section to your ``~/.pypirc``
+  with lines like ``collective.sentry = collective``.  For that package this
+  wins over the ``TWINE_REPOSITORY`` environment variable.
+- Added ``zest.pocompile`` and ``zestreleaser.towncrier`` to the ``recommended`` extra.
+  This is expected by Plone packages.
+  If you don't have ``.po`` files and don't have any ``towncrier`` settings, this changes nothing.
+  [maurits]
 
 
 9.9.1 (2026-05-20)

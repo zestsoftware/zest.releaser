@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "zest.releaser"
-version = "9.9.2.dev0"
+version = "9.10.0.dev0"
 description = "Software releasing made easy and repeatable"
 license = "GPL-2.0-or-later"
 authors = [
@@ -37,6 +37,7 @@ classifiers = [
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
     "Programming Language :: Python :: Implementation :: CPython",
     "Programming Language :: Python :: Implementation :: PyPy",
     "Topic :: Software Development :: Libraries :: Python Modules",
@@ -51,6 +52,8 @@ recommended = [
     "check-manifest",
     "pep440",
     "pyroma",
+    "zest.pocompile",
+    "zestreleaser.towncrier",
 ]
 test = [
     "zope.testing",
