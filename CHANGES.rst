@@ -1,7 +1,7 @@
 Changelog for zest.releaser
 ===========================
 
-9.10.0 (unreleased)
+9.10.0 (2026-12-04)
 -------------------
 
 - Allow choosing the twine repository per package.  Add a
